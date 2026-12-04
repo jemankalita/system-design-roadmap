@@ -99,7 +99,7 @@ Proximity Service · Nearby Friends · Google Maps · Distributed Message Queue 
 **Interview subset (6–8 h):** Proximity Service, Distributed Message Queue, Hotel Reservation, Payment System.
 </details>
 
-**Verdict:** popular and well illustrated, but some readers find Vol 1 "quite sparse", and an experienced interviewer has written about failing an interview after *memorizing* its approaches. Hello Interview's **free** guides and the free [karanpratapsingh](https://github.com/karanpratapsingh/system-design) case studies cover the same core problems. **Optional:** borrow it from a library or senior if you can, and don't buy ByteByteGo just for it.
+**Verdict:** popular and well illustrated, but some readers find Vol 1 "quite sparse", and an experienced interviewer has written about failing an interview after *memorizing* its approaches. Hello Interview's **free** guides and the free [karanpratapsingh](https://github.com/karanpratapsingh/system-design) case studies cover the same core problems. **Optional single purchase:** if you want *one* case-study book, Vol 1 is still Reddit's most-cited beginner pick (*"very much top-down and accessible for beginners"*). Use it **closed-book**: attempt each chapter's problem before reading it. Borrow it if you can, and don't buy ByteByteGo just for it.
 
 ---
 
@@ -131,6 +131,18 @@ Proximity Service · Nearby Friends · Google Maps · Distributed Message Queue 
 **Structure:** **Part I – Storage Engines** (B-trees, file formats, transaction processing and recovery, LSM-trees) and **Part II – Distributed Systems** (failure detection, leader election, replication and consistency, anti-entropy, distributed transactions, consensus).
 
 **Verdict:** ![](https://img.shields.io/badge/-Deep_dive-6e7781) Excellent if you want to know *how a database actually works*, for example alongside [CMU 15-445](university-courses.md#3-cmu-15-445645-database-systems). Not needed for interviews. Read it only after DDIA's storage chapters make you curious.
+
+---
+
+## More books the community rates (hidden gems)
+
+| Book | Cost | Stage | Why |
+|---|:-:|:-:|---|
+| *Head First Design Patterns* (2nd ed., O'Reilly) | 💲 | 4 | The book most often named in Indian LLD threads. Learn patterns intuitively |
+| [*A Philosophy of Software Design*](https://web.stanford.edu/~ouster/cgi-bin/book.php) (John Ousterhout) | 💲 | 4–5 | Module design and complexity; sharpens LLD judgment |
+| [*The Architecture of Open Source Applications*](https://aosabook.org/en/) | 🆓 online | 5 | Real systems explained by the people who built them |
+| [Google SRE books](https://sre.google/books/) | 🆓 online | 5 | Reliability, SLOs, incident response: the operations side |
+| *Designing Machine Learning Systems* (Chip Huyen) | 💲 | 5 | Only if you're targeting ML or AI-lab roles |
 
 ---
 

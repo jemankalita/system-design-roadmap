@@ -4,7 +4,7 @@
 
 | Platform | Free tier | Paid price | Stage | Verdict |
 |---|---|---|:-:|:-:|
-| [Hello Interview](#1-hello-interview) | ✅ Strong ("in a Hurry" guides for HLD and LLD, many breakdowns) | $47/mo · $89/yr · $299 lifetime (official) | 3–4 | ![](https://img.shields.io/badge/-Essential_(free)-2ea44f) |
+| [Hello Interview](#1-hello-interview) | ✅ ~60% free (46 of 76 SD pages; 16 of 32 breakdowns) + free LLD guide | $47/mo · $89/yr · $299 lifetime (official) | 3–4 | ![](https://img.shields.io/badge/-Essential_(free)-2ea44f) |
 | [ByteByteGo](#2-bytebytego) | Preview chapters only | ~$189/yr · ~$499 lifetime · ₹8,299/yr · ₹21,849 lifetime (third-party) | 3 | ![](https://img.shields.io/badge/-Skip_paid-cf222e) |
 | [Grokking the System Design Interview](#3-grokking-the-system-design-interview-designgurus) | Intro + fundamentals | Per-course lifetime or annual (regional/UPI pricing) | 3 | ![](https://img.shields.io/badge/-Skip-cf222e) |
 | [Exponent (now "Aced")](#4-exponent--aced) | ✅ 5 peer mocks / month | Pro $79/mo (third-party) | 3–4 | ![](https://img.shields.io/badge/-Optional_(free_mocks)-d29922) |
@@ -13,56 +13,48 @@
 
 ## 1. Hello Interview
 
-Written by ex-Meta and ex-Amazon interviewers. Community sentiment is unusually consistent: *"Hello interview is the goat prep"* (r/leetcode), and *"Follow HelloInterview religiously for system design interviews, they are more than enough"* (r/developersIndia).
+Built by Evan King (former Meta staff engineer) and Stefan Mai (ex-Meta, Amazon). It is the **most-recommended system design resource on Reddit in 2025–26**, with about 73 mentions across 21 threads we sampled. Treat that number with care: several viral "guides" praising it were called out by commenters as AI-written ads or purchased accounts (see [community insights](../community-insights.md)). The free content holds up on its own: spot-checks of the Bitly, CAP and Key Technologies pages found them accurate, and many pages were updated in 2026.
 
-### 🆓 System Design in a Hurry (free account; premium items show a 🔒)
+### 🆓 vs 🔒 System Design: exactly what's free (checked page by page, Dec 2026)
 
-| Section | Link | Est. time |
-|---|---|:-:|
-| Introduction | [/in-a-hurry/introduction](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) | 20 min |
-| How to Prepare | [/in-a-hurry/how-to-prepare](https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare) | 20 min |
-| Delivery Framework | [/in-a-hurry/delivery](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery) | 45 min |
-| Core Concepts | [/in-a-hurry/core-concepts](https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts) | 1.5 h |
-| Key Technologies | [/in-a-hurry/key-technologies](https://www.hellointerview.com/learn/system-design/in-a-hurry/key-technologies) | 1.5 h |
-| Common Patterns | [/in-a-hurry/patterns](https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns) | 1 h |
-| Problem Breakdowns (index) | [/in-a-hurry/problem-breakdowns](https://www.hellointerview.com/learn/system-design/in-a-hurry/problem-breakdowns) | 10 min |
+**46 of 76 pages are free (~60%).** The newest problem breakdowns are all premium.
 
-**Core-concept deep pages (~30–45 min each):**
-[Networking Essentials](https://www.hellointerview.com/learn/system-design/core-concepts/networking-essentials) ·
-[API Design](https://www.hellointerview.com/learn/system-design/core-concepts/api-design) ·
-[Data Modeling](https://www.hellointerview.com/learn/system-design/core-concepts/data-modeling) ·
-[DB Indexing](https://www.hellointerview.com/learn/system-design/core-concepts/db-indexing) ·
-[Caching](https://www.hellointerview.com/learn/system-design/core-concepts/caching) ·
-[Sharding](https://www.hellointerview.com/learn/system-design/core-concepts/sharding) ·
-[Consistent Hashing](https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing) ·
-[CAP Theorem](https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem) ·
-[**Numbers to Know**](https://www.hellointerview.com/learn/system-design/core-concepts/numbers-to-know)
+| Section | 🆓 Free | 🔒 Premium |
+|---|---|---|
+| **In a Hurry** (7) | All 7: [Introduction](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) · [How to Prepare](https://www.hellointerview.com/learn/system-design/in-a-hurry/how-to-prepare) · [Delivery Framework](https://www.hellointerview.com/learn/system-design/in-a-hurry/delivery) · [Core Concepts](https://www.hellointerview.com/learn/system-design/in-a-hurry/core-concepts) · [Key Technologies](https://www.hellointerview.com/learn/system-design/in-a-hurry/key-technologies) · [Common Patterns (overview)](https://www.hellointerview.com/learn/system-design/in-a-hurry/patterns) · [Breakdowns index](https://www.hellointerview.com/learn/system-design/in-a-hurry/problem-breakdowns) | — |
+| **Core concepts** (9) | [Networking Essentials](https://www.hellointerview.com/learn/system-design/core-concepts/networking-essentials) · [API Design](https://www.hellointerview.com/learn/system-design/core-concepts/api-design) · [Data Modeling](https://www.hellointerview.com/learn/system-design/core-concepts/data-modeling) · [Caching](https://www.hellointerview.com/learn/system-design/core-concepts/caching) · [Sharding](https://www.hellointerview.com/learn/system-design/core-concepts/sharding) · [Consistent Hashing](https://www.hellointerview.com/learn/system-design/core-concepts/consistent-hashing) · [CAP Theorem](https://www.hellointerview.com/learn/system-design/core-concepts/cap-theorem) | Database Indexing · Numbers to Know |
+| **Patterns** (7) | — (only the free overview above) | All 7: Real-time Updates · Dealing with Contention · Multi-step Processes · Scaling Reads · Scaling Writes · Large Blobs · Long-running Tasks |
+| **Deep dives** (15) | [Redis](https://www.hellointerview.com/learn/system-design/deep-dives/redis) · [Kafka](https://www.hellointerview.com/learn/system-design/deep-dives/kafka) · [Cassandra](https://www.hellointerview.com/learn/system-design/deep-dives/cassandra) · [DynamoDB](https://www.hellointerview.com/learn/system-design/deep-dives/dynamodb) · [Elasticsearch](https://www.hellointerview.com/learn/system-design/deep-dives/elasticsearch) · [API Gateway](https://www.hellointerview.com/learn/system-design/deep-dives/api-gateway) · [Temporal](https://www.hellointerview.com/learn/system-design/deep-dives/temporal) · [Proximity Search](https://www.hellointerview.com/learn/system-design/deep-dives/proximity-search) · [Vector DBs](https://www.hellointerview.com/learn/system-design/deep-dives/vector-databases) · [Time-series DBs](https://www.hellointerview.com/learn/system-design/deep-dives/time-series-databases) | PostgreSQL · Flink · ZooKeeper · Data Structures for Big Data · Change Data Capture |
+| **Problem breakdowns** (32) | 16 (see below) | Yelp · Instagram · Strava · Distributed Cache · Online Auction · Job Scheduler · News Aggregator · Price Tracker · Notification System · Robinhood · Google Docs · Payment System · Metrics Monitoring · Online Chess · ChatGPT · Flash Sale |
+| **[In the wild](https://www.hellointerview.com/learn/system-design/in-the-wild)** (6) | All 6 (Shopify, Discord, Slack, Figma, Spotify, Meta engineering write-ups) | — |
 
-**Pattern pages (~30–45 min each):**
-[Real-time Updates](https://www.hellointerview.com/learn/system-design/patterns/realtime-updates) ·
-[Dealing with Contention](https://www.hellointerview.com/learn/system-design/patterns/dealing-with-contention) ·
-[Multi-step Processes](https://www.hellointerview.com/learn/system-design/patterns/multi-step-processes) ·
-[Scaling Reads](https://www.hellointerview.com/learn/system-design/patterns/scaling-reads) ·
-[Scaling Writes](https://www.hellointerview.com/learn/system-design/patterns/scaling-writes) ·
-[Large Blobs](https://www.hellointerview.com/learn/system-design/patterns/large-blobs) ·
-[Long-running Tasks](https://www.hellointerview.com/learn/system-design/patterns/long-running-tasks)
+**Free replacements for the locked pages:** for *Numbers to Know*, use [napkin-math](https://github.com/sirupsen/napkin-math). For *Database Indexing*, use [Karan Ch. II "Indexes"](https://github.com/karanpratapsingh/system-design). For the *pattern pages*, use the free Common Patterns overview plus [learnsystem.design](https://learnsystem.design/curriculum/) M01–M04.
 
-**Starter problem breakdowns** (attempt for 45 min first, then read; ~1.5–2 h each):
+**Recommended free breakdowns** (attempt closed-book for 35–45 min first, then read; ~1.5–2 h each):
 
 | Order | Problem | Why this one |
 |:-:|---|---|
 | 1 | [Bitly (URL shortener)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/bitly) | The canonical first problem: hashing, read-heavy caching |
-| 2 | [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) | Contention and consistency |
-| 3 | [Facebook News Feed](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-news-feed) | Fan-out on write vs read |
-| 4 | [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) | Real-time delivery, WebSockets |
-| 5 | [Distributed Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) | Algorithms plus distributed counters |
-| 6 | [Dropbox](https://www.hellointerview.com/learn/system-design/problem-breakdowns/dropbox) | Large blobs, sync |
-| 7 | [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) | Geospatial indexing |
-| 8 | [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) | Video pipeline, CDN |
+| 2 | [Rate Limiter](https://www.hellointerview.com/learn/system-design/problem-breakdowns/distributed-rate-limiter) | Algorithms plus distributed counters |
+| 3 | [Ticketmaster](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ticketmaster) | Booking and contention, the same domain as Indian machine-coding rounds |
+| 4 | [Facebook News Feed](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-news-feed) | Fan-out on write vs read |
+| 5 | [WhatsApp](https://www.hellointerview.com/learn/system-design/problem-breakdowns/whatsapp) | Real-time delivery, WebSockets |
+| 6 | [Local Delivery (Gopuff)](https://www.hellointerview.com/learn/system-design/problem-breakdowns/gopuff) | The quick-commerce pattern (Swiggy, Zepto, Blinkit) |
+| 7 | [Dropbox](https://www.hellointerview.com/learn/system-design/problem-breakdowns/dropbox) | Large blobs, sync |
+| 8 | [Web Crawler](https://www.hellointerview.com/learn/system-design/problem-breakdowns/web-crawler) | Queues, politeness, dedup |
 
-> Some breakdowns are premium-only and marked with a lock, and which ones are free changes over time.
+Other free breakdowns: [Uber](https://www.hellointerview.com/learn/system-design/problem-breakdowns/uber) · [YouTube](https://www.hellointerview.com/learn/system-design/problem-breakdowns/youtube) · [Top K](https://www.hellointerview.com/learn/system-design/problem-breakdowns/top-k) · [Tinder](https://www.hellointerview.com/learn/system-design/problem-breakdowns/tinder) · [LeetCode](https://www.hellointerview.com/learn/system-design/problem-breakdowns/leetcode) · [FB Live Comments](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-live-comments) · [Ad Click Aggregator](https://www.hellointerview.com/learn/system-design/problem-breakdowns/ad-click-aggregator) · [FB Post Search](https://www.hellointerview.com/learn/system-design/problem-breakdowns/fb-post-search)
 
-**Est. total (free tier):** about **6 h** for "in a Hurry", **6–8 h** for the core-concept and pattern pages, and **12–16 h** for 8 attempt-first breakdowns.
+**Est. time (free tier):**
+
+| Block | Reading | With practice |
+|---|:-:|:-:|
+| 7 "in a Hurry" pages | ~1.25 h | ~2 h |
+| 7 free core concepts (Networking Essentials alone is ~11k words) | 2–2.5 h | 3 h |
+| 8 recommended breakdowns | ~4 h | 12–16 h |
+| 10 free deep dives | ~3.5 h | optional |
+
+**Known criticisms:** some find the solutions "mid at best", and say the framework turns into a rote ritual if you follow it mechanically. One Reddit user said it throws distributed-systems terms around as if you already know them, which is a good reason to finish Stages 0–2 first. Every page also carries a premium upsell.
 
 ### 🆓 Low-Level Design in a Hurry
 
@@ -78,7 +70,7 @@ Written by ex-Meta and ex-Amazon interviewers. Community sentiment is unusually 
 **LLD problems:** [Parking Lot](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/parking-lot) · [Elevator](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/elevator) · [BookMyShow](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/bookmyshow) · [Connect Four](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/connect-four) · [File System](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/file-system) · [Amazon Locker](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/amazon-locker) · [Inventory Management](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/inventory-management) · [Logging Service](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/logging-service) · [Rate Limiter](https://www.hellointerview.com/learn/low-level-design/problem-breakdowns/rate-limiter)
 
 > [!IMPORTANT]
-> The intro states that *"for interviews in India or Asia, the expectation is closer to structured pseudocode"*, and that smaller and mid-size companies there ask about design patterns more directly, with vaguer requirements.
+> The intro says *"for interviews in India or Asia, the expectation is closer to structured pseudocode"*. **Reddit reports from Flipkart, PhonePe and Razorpay (2025–26) disagree: they run your code.** Practice to the stricter standard: runnable, in-memory code with a main/driver. See [LLD for Indian interviews](lld-india.md).
 
 **Est. time:** guides about 5–6 h, plus about 1.5–2 h per problem.
 

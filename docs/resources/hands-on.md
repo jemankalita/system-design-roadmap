@@ -4,7 +4,7 @@
 
 | Resource | What | Cost | Est. time | Stage | Verdict |
 |---|---|:-:|:-:|:-:|:-:|
-| [sirupsen/napkin-math](#1-napkin-math) | Modern latency, throughput and cost numbers, plus estimation technique | 🆓 | 2 h + practice | 2–3 | ![](https://img.shields.io/badge/-Essential-2ea44f) |
+| [sirupsen/napkin-math](#1-napkin-math) | Modern latency, throughput and cost numbers, plus estimation technique | 🆓 | ~1 h skim | 2–3 | ![](https://img.shields.io/badge/-Essential-2ea44f) |
 | [Jeff Dean latency numbers](#2-latency-numbers-every-programmer-should-know) | The classic 2012-era table | 🆓 | 30 min | 2 | ![](https://img.shields.io/badge/-Reference_only-8250df) |
 | [CodeCrafters](#3-codecrafters) | Build your own Redis, Kafka, DNS, HTTP server… | Freemium | 10–40 h per challenge | 5 | ![](https://img.shields.io/badge/-Optional_project-d29922) |
 | [LLD / machine-coding drills](#4-lld--machine-coding-drills) | Timed OOP design problems | 🆓 | 1.5–2 h each | 4 | ![](https://img.shields.io/badge/-Essential_(India)-2ea44f) |
@@ -17,7 +17,7 @@
 |---|---|
 | **Link** | [github.com/sirupsen/napkin-math](https://github.com/sirupsen/napkin-math) |
 | **Why** | Numbers **re-measured in October 2026** on current cloud hardware (GCP c4, AWS Graviton4) |
-| **Est. time** | about 2 h to read and internalize, then 10 min of estimation practice per design problem |
+| **Est. time** | about 1 h to skim and internalize, then 5 min of estimation per design problem |
 
 **Numbers worth memorizing (from the repo):**
 
@@ -29,7 +29,10 @@
 | Simple DB query | ~500 µs |
 | Blob storage GET | ~80 ms |
 
-It also covers cloud cost tables, Fermi decomposition, working in powers of ten, and the rule of "no more than 6 assumptions". Pair it with Hello Interview's [Numbers to Know](https://www.hellointerview.com/learn/system-design/core-concepts/numbers-to-know).
+It also covers cloud cost tables, Fermi decomposition, working in powers of ten, and the rule of "no more than 6 assumptions". (Hello Interview's "Numbers to Know" page is premium, and napkin-math covers the same ground for free.)
+
+> [!TIP]
+> Interviewers on Reddit say candidates "get bogged down in math". Spend about **1 hour** here and keep estimates to one line each; don't make it a drill topic.
 
 ---
 
@@ -89,3 +92,6 @@ It also covers cloud cost tables, Fermi decomposition, working in powers of ten,
 **Core patterns to know cold:** Strategy · State · Factory · Observer · Singleton (and why to avoid overusing it) · plus SOLID principles.
 
 **Est. time:** 8 problems × ~2 h, plus 5–6 h of guides, is about **20–25 h**.
+
+> [!IMPORTANT]
+> For Indian rounds, write **runnable Java (or your OOP language) with a main/driver, in-memory**, not pseudocode. Indian prompts now lean toward **wallets, slot booking with waitlists, discounts and BNPL**. The full India-specific plan (formats by company, resources, paid-course tiers and a 10-problem drill set) is in [**LLD for Indian interviews →**](lld-india.md)

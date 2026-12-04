@@ -1,8 +1,8 @@
-# 🌐 13 popular free system-design sites and repos, ranked
+# 🌐 15 popular free system-design sites and repos, ranked
 
 [← Back to README](../README.md)
 
-Ranked for someone **starting from scratch who wants interview readiness eventually**. Each was inspected directly in December 2026.
+Ranked for someone **starting from scratch who wants interview readiness eventually**. Each was inspected directly in December 2026. ➕ marks the two added later.
 
 | Rank | Resource | Verdict | Format | Size / time | Why |
 |:-:|---|:-:|---|:-:|---|
@@ -19,6 +19,8 @@ Ranked for someone **starting from scratch who wants interview readiness eventua
 | 11 | [madd86/awesome-system-design](https://github.com/madd86/awesome-system-design) | ![](https://img.shields.io/badge/-Skip-cf222e) | Link list | — | Stale, and half of it is a vendor/tool catalog |
 | 12 | ["Top 5 GitHub repos…" (dev.to, 2023)](https://dev.to/kumarkalyan/top-5-github-repositories-to-achieve-system-design-mastery-27n4) | ![](https://img.shields.io/badge/-Skip-cf222e) | Listicle | — | Embeds of the repos above with out-of-date star counts |
 | 13 | [insideout.sh](https://insideout.sh/) | ![](https://img.shields.io/badge/-Skip-cf222e) | Paid courses | — | AI, quant and security only. **No system design content** |
+| ➕ | [**systemdesign.io**](https://systemdesign.io/) | ![](https://img.shields.io/badge/-Use_later_(Stage_3)-0969da) | HLD question bank | 55 questions · ~60 company tags | Free. Unusual prompts ("6M burgers in one hour", Wire Transfer API) with "details you should know" checklists. Its own solutions are still placeholders; "Solutions available" means **external links**. Some difficulty labels are off. Operator anonymous |
+| ➕ | [mySystemDesign](https://mysystemdesign.vercel.app/) | ![](https://img.shields.io/badge/-Reference_(LLD_prompts)-8250df) | Link aggregator + checklists | 6 phases · 40 topics · 88 interview Qs | No lessons of its own. Anonymous, with visible errors (wrong video links, "Redis" listed as a company). Worth one visit for its [88-question list](https://mysystemdesign.vercel.app/questions) of Indian machine-coding prompts. **Don't use it as your roadmap** |
 
 ## How they overlap
 

@@ -27,26 +27,34 @@
 - [ ] roadmap.sh checklist pass
 
 ## Stage 3 · HLD practice (15–20 h)
-- [ ] Hello Interview "in a Hurry" (all sections)
-- [ ] Primer: "How to approach" + 3 solutions
+- [ ] Hello Interview "in a Hurry" (all 7 free pages)
+- [ ] Primer: "How to approach" (4-step method)
 - [ ] Attempt-first: Bitly
+- [ ] Attempt-first: Rate Limiter
 - [ ] Attempt-first: Ticketmaster
 - [ ] Attempt-first: News Feed
 - [ ] Attempt-first: WhatsApp
-- [ ] Attempt-first: Rate Limiter
+- [ ] Attempt-first: Local Delivery (Gopuff)
+- [ ] Attempt-first: Dropbox
+- [ ] Attempt-first: Web Crawler
+- [ ] Safety net: one end-to-end walkthrough with DB schema and SQL
+- [ ] 5 prompts from systemdesign.io
 - [ ] learnsystem.design M10 (3 capstones, timed)
 - [ ] 2–3 peer mocks
 
 ## Stage 4 · LLD (20–30 h)
 - [ ] Hello Interview LLD in a Hurry
-- [ ] Parking Lot (≤ 90 min)
-- [ ] Vending Machine
-- [ ] Snake & Ladder
+- [ ] 7-pattern core: Strategy · State · Factory · Observer · Builder · Decorator · Singleton
+- [ ] Parking Lot (≤ 90 min, runnable)
 - [ ] LRU Cache
-- [ ] BookMyShow
-- [ ] Elevator
-- [ ] Rate Limiter
+- [ ] Snake & Ladder
 - [ ] Splitwise
+- [ ] Wallet with transaction history
+- [ ] Slot booking with waitlist + cancellation cutoff
+- [ ] Discount / billing engine
+- [ ] BNPL or job scheduler
+- [ ] Vending Machine
+- [ ] Elevator
 
 ## Stage 5 · Deep dives (pick any)
 - [ ] Kleppmann Cambridge lectures (8)

@@ -13,6 +13,11 @@
 | [Hussein Nasser](https://www.youtube.com/@hnasr) | Backend and networking fundamentals: proxies, TCP, DB internals | Intermediate | 0–2, 5 | ![](https://img.shields.io/badge/-Recommended-0969da) |
 | [Jordan Has No Life](https://www.youtube.com/@jordanhasnolife5163) | The deepest free systems-design lecture series | Advanced | 5 | ![](https://img.shields.io/badge/-Later-6e7781) |
 | [Gaurav Sen](https://www.youtube.com/@gkcs) | Classic short concept videos | Beginner | 1–2 | ![](https://img.shields.io/badge/-Free_videos_only-d29922) |
+| [freeCodeCamp: System Design for Beginners](https://www.youtube.com/watch?v=m8Icp_Cid5o) | One long free course; an alternative Stage 1 intro | Beginner | 1 | ![](https://img.shields.io/badge/-Hidden_gem-2ea44f) |
+| [System Design Interview (Mikhail Smarshchok)](https://www.youtube.com/@SystemDesignInterview) | Builds intuition from first principles, not spoon-feeding | Intermediate | 2–3 | ![](https://img.shields.io/badge/-Hidden_gem-2ea44f) |
+| [Aryan Mittal](https://www.youtube.com/@ARYANMITTAL) | Gentle LLD start (Indian creator) | Beginner | 4 | ![](https://img.shields.io/badge/-LLD-0969da) |
+| [Concept && Coding (Shrayansh Jain)](https://www.youtube.com/@ConceptandCoding) | Full LLD + HLD playlists; some content members-only | Beginner → mid | 4 | ![](https://img.shields.io/badge/-LLD_(split_opinion)-d29922) |
+| [Coder Army](https://www.youtube.com/@CoderArmy9) | HLD videos recommended in 2026 Indian threads | Beginner | 2–3 | ![](https://img.shields.io/badge/-Optional-d29922) |
 
 ## Notes from community sentiment
 
@@ -29,4 +34,5 @@
 | 0–1 | Hussein Nasser on proxies vs reverse proxies and TCP. ByteByteGo videos on DNS, CDN and load balancers |
 | 2 | ByteByteGo / Gaurav Sen on consistent hashing, caching and sharding. Arpit Bhayani's deep dives on any topic you found confusing |
 | 3 | Hello Interview full walkthroughs (Bitly, Ticketmaster, WhatsApp, News Feed). **Pause and attempt first** |
+| 4 | Aryan Mittal's LLD series, then Concept && Coding for more problems |
 | 5 | Jordan Has No Life's systems-design concepts series. Arpit Bhayani's paper and engineering-blog breakdowns |

@@ -17,4 +17,6 @@
 
 **Counterpoint:** a March 2026 r/csMajors poster called system design at intern and new-grad level *"pretty normal now"*, usually easier and less ambiguous than senior rounds. Research your target company.
 
+**India, 2026 example:** HashedIn by Deloitte's 8.1 LPA campus drive (Feb 2026) ran a **full HLD round** for freshers (FR/NFR, API gateway, load balancer, DB schema, 5–6 SQL queries, scaling, an AI-integration prompt), and only 2 of 12 advanced. Rare, but prepare **one end-to-end walkthrough** as a safety net. Machine-coding formats by company are in [LLD for Indian interviews](resources/lld-india.md).
+
 **Takeaway:** for DSA-first candidates, Stages 0–2 build understanding (they help with projects, CN/DBMS coursework and resume discussions), Stage 4 (LLD) is the highest-ROI design prep in India, and Stage 3 should be timed for loops that actually include an HLD round.

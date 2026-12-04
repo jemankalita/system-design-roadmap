@@ -16,7 +16,10 @@ The most common failure in system design prep is **reading far more than practic
 | [Grokking](https://www.designgurus.io/course/grokking-the-system-design-interview) | Overlaps the free primers. Opinion is split |
 | [Acing the System Design Interview](https://www.manning.com/books/acing-the-system-design-interview) | Good, but redundant with free material |
 | Gaurav Sen **paid** courses and cohorts | Negative 2026 community sentiment. The free videos are fine |
-| Alex Xu books **bought separately** | Optional at best. Free Hello Interview breakdowns cover the same problems |
+| Arpit Bhayani **₹49,999 masterclass** | Targets SDE-2+. One 2026 review: value for money 3/10, "buy if your company is paying" |
+| AI practice tools pushed in Reddit comments | Many are promoted by affiliated accounts. Use free peer mocks or an LLM-as-interviewer instead |
+| [mySystemDesign](https://mysystemdesign.vercel.app/) **as a roadmap** | Anonymous link aggregator with errors. Use only its [question list](https://mysystemdesign.vercel.app/questions) |
+| Pirated courses on Telegram | Often scams |
 
 ## 📎 Extra reading (look things up; don't study cover to cover)
 
@@ -25,7 +28,10 @@ The most common failure in system design prep is **reading far more than practic
 | [ByteByteGo system-design-101](https://github.com/ByteByteGoHq/system-design-101) | 5-minute visual revision of one concept |
 | [roadmap.sh/system-design](https://roadmap.sh/system-design) | A checklist once, at the end of Stage 2 |
 | [System Design from First Principles](https://system-design-from-first-principles.vercel.app/) | Only its API-styles, message-queue and geospatial chapters |
-| Primer topic sections and [Anki decks](https://github.com/donnemartin/system-design-primer) | karanpratapsingh covers the same ground more currently. The decks date from 2017 |
+| Primer topic sections, worked solutions and [Anki decks](https://github.com/donnemartin/system-design-primer) | karanpratapsingh covers the topics more currently, and Hello Interview's free breakdowns cover the classic problems in more depth. Keep only the primer's 4-step method. The decks date from 2017 |
+| [systemdesign.io](https://systemdesign.io/) | A prompt bank late in Stage 3. Its links are not answer keys |
+| Back-of-envelope maths | A 1-hour [napkin-math](https://github.com/sirupsen/napkin-math) skim, not a drill topic |
+| Alex Xu Vol 1 | Optional single purchase only; read it closed-book |
 | [Jeff Dean latency numbers](https://gist.github.com/jboner/2841832) | Orders of magnitude only. Use [napkin-math](https://github.com/sirupsen/napkin-math) for values |
 
 ## ⏳ Defer to Stage 5 (excellent, but not now)

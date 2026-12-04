@@ -12,7 +12,7 @@
 
 **A staged, time-boxed path for learning system design from scratch: what to use at each stage, how long it takes, and what to skip.**
 
-[Roadmap](docs/roadmap.md) · [Resource library](#-resource-library) · [Ranked web resources](docs/web-resources-ranked.md) · [Skip list](docs/skip-list.md) · [Progress tracker](TRACKER.md)
+[Roadmap](docs/roadmap.md) · [Resource library](#-resource-library) · [Ranked web resources](docs/web-resources-ranked.md) · [What Reddit says](docs/community-insights.md) · [LLD for India](docs/resources/lld-india.md) · [Skip list](docs/skip-list.md) · [Progress tracker](TRACKER.md)
 
 </div>
 
@@ -28,8 +28,8 @@
 | **1** | Click through [**designed-to-scale**](https://designed-to-scale.vercel.app/), a 40-lesson animated intro | ~8–12 h |
 | **2** | Work modules 1–4 of [**learnsystem.design**](https://learnsystem.design/curriculum/). Predict the answer, then run the simulation | ~15–20 h |
 | **3** | Read alongside it from [**karanpratapsingh/system-design**](https://github.com/karanpratapsingh/system-design), the best free written textbook | ~20–30 h |
-| **4** | Practice with [**Hello Interview: System Design in a Hurry**](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction). Attempt each design before reading the answer | ~15–20 h |
-| **5** | For new-grad or SDE-1 loops in India, also do [**Low-Level Design in a Hurry**](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/introduction) with 90-minute machine-coding drills | ~20–30 h |
+| **4** | Practice with [**Hello Interview: System Design in a Hurry**](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) (~60% free, [see what's free](docs/resources/platforms.md#1-hello-interview)). Attempt each design closed-book before reading the answer | ~15–20 h |
+| **5** | For new-grad or SDE-1 loops in India, **do this before step 4**: [LLD and machine coding](docs/resources/lld-india.md), meaning runnable Java in 90 minutes on booking, wallet and discount problems | ~20–30 h |
 
 ---
 
@@ -57,8 +57,8 @@ flowchart LR
 | **0 · Prerequisites** | Know how one request travels: IP, TCP, DNS, HTTP, SQL basics | [Karan](https://github.com/karanpratapsingh/system-design) **Ch. I** (IP → Proxy) and **Ch. II** (SQL → Transactions), plus your CN/DBMS notes | 6–10 h |
 | **1 · Intro** | Build a mental picture of every building block | [designed-to-scale](https://designed-to-scale.vercel.app/), all 9 modules (482 listed minutes) | 10–12 h |
 | **2 · Core** | Understand trade-offs: replication, sharding, caching, queues, limits | [learnsystem.design](https://learnsystem.design/curriculum/) **M01–M04**, Karan **Ch. II–III**, [napkin-math](https://github.com/sirupsen/napkin-math) | 25–35 h |
-| **3 · HLD practice** | Design under time pressure using a repeatable framework | [Hello Interview "in a Hurry"](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction), [Primer](https://github.com/donnemartin/system-design-primer) method and solutions, learnsystem.design **M10** | 15–20 h |
-| **4 · LLD** | Write extensible, working OOP code in 90 minutes | [Hello Interview LLD](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/introduction), [amanboss9/low-level-design](https://github.com/amanboss9/low-level-design) | 20–30 h |
+| **3 · HLD practice** | Design under time pressure using a repeatable framework | [Hello Interview "in a Hurry"](https://www.hellointerview.com/learn/system-design/in-a-hurry/introduction) + 8 free breakdowns, [Primer](https://github.com/donnemartin/system-design-primer) 4-step method, learnsystem.design **M10**, [systemdesign.io](https://systemdesign.io/) prompts | 15–20 h |
+| **4 · LLD** | Runnable, extensible OOP code in 90 minutes | [Hello Interview LLD](https://www.hellointerview.com/learn/low-level-design/in-a-hurry/introduction), [ashishps1/awesome-low-level-design](https://github.com/ashishps1/awesome-low-level-design), [10-problem drill set](docs/resources/lld-india.md) | 20–30 h |
 | **5 · Deep dives** | Real distributed-systems understanding | [DDIA 2e](docs/resources/books.md), [Kleppmann lectures](docs/resources/university-courses.md), [MIT 6.5840](docs/resources/university-courses.md), [papers](docs/resources/papers.md) | 50–200+ h |
 
 📖 **Stage-by-stage detail, checkpoints, and "done when" criteria:** [`docs/roadmap.md`](docs/roadmap.md)
@@ -106,8 +106,8 @@ Every resource has a dedicated page with **direct links, cost, level, exact chap
 <td width="50%" valign="top">
 
 ### 🌐 [Web courses and repos](docs/web-resources-ranked.md)
-13 popular free sites and GitHub repos, **ranked** with verdicts.<br/>
-designed-to-scale · learnsystem.design · karanpratapsingh · system-design-primer · ByteByteGo 101 · roadmap.sh · …
+15 popular free sites and GitHub repos, **ranked** with verdicts.<br/>
+designed-to-scale · learnsystem.design · karanpratapsingh · system-design-primer · systemdesign.io · roadmap.sh · …
 
 </td>
 <td width="50%" valign="top">
@@ -153,6 +153,20 @@ MapReduce → GFS → Bigtable → Dynamo → Raft → Spanner, with reading ord
 
 </td>
 </tr>
+<tr>
+<td valign="top">
+
+### 🇮🇳 [LLD and machine coding for India](docs/resources/lld-india.md)
+Round formats by company (Flipkart, PhonePe, Razorpay, CRED, Amazon) · the 7-pattern core · paid-course tiers in ₹ · a 10-problem drill set
+
+</td>
+<td valign="top">
+
+### 💬 [What Reddit and HN say](docs/community-insights.md)
+Most-mentioned resources · the astroturfing warning · what's overrated · hidden gems · methods that worked
+
+</td>
+</tr>
 </table>
 
 ---
@@ -161,11 +175,11 @@ MapReduce → GFS → Bigtable → Dynamo → Raft → Spanner, with reading ord
 
 | Verdict | Resources |
 |---|---|
-| ![Essential](https://img.shields.io/badge/-Essential-2ea44f) | designed-to-scale · learnsystem.design · karanpratapsingh/system-design · Hello Interview (free) · napkin-math |
-| ![Use later](https://img.shields.io/badge/-Use_later-0969da) | system-design-primer (method and solutions) · Kleppmann lectures · Understanding Distributed Systems · InterviewReady links · ResourceHive |
-| ![Reference only](https://img.shields.io/badge/-Reference_only-8250df) | ByteByteGo system-design-101 · roadmap.sh · System Design from First Principles · Jeff Dean latency numbers |
+| ![Essential](https://img.shields.io/badge/-Essential-2ea44f) | designed-to-scale · learnsystem.design · karanpratapsingh/system-design · Hello Interview (free tier: HLD and LLD) · ashishps1/awesome-low-level-design · napkin-math (1-h skim) |
+| ![Use later](https://img.shields.io/badge/-Use_later-0969da) | system-design-primer (4-step method) · systemdesign.io (prompt bank) · Kleppmann lectures · Understanding Distributed Systems · InterviewReady links · ResourceHive · freeCodeCamp intro |
+| ![Reference only](https://img.shields.io/badge/-Reference_only-8250df) | ByteByteGo system-design-101 · roadmap.sh · System Design from First Principles · mySystemDesign (LLD prompt list) · Jeff Dean latency numbers |
 | ![Deep dive](https://img.shields.io/badge/-Deep_dive_(later)-6e7781) | DDIA 2e · MIT 6.5840 · CMU 15-445 · Database Internals · classic papers · Jordan Has No Life |
-| ![Skip](https://img.shields.io/badge/-Skip-cf222e) | Paid ByteByteGo · Grokking · Acing the SD Interview · Fanout paid tier · insideout.sh · madd86/awesome-system-design · "Top 5 repos" listicles |
+| ![Skip](https://img.shields.io/badge/-Skip-cf222e) | Paid ByteByteGo · Grokking · Acing the SD Interview · Arpit Bhayani ₹49,999 masterclass (for freshers) · Fanout paid tier · insideout.sh · madd86/awesome-system-design · "Top 5 repos" listicles · AI practice tools pushed in comments |
 
 ➡️ Full reasoning in [`docs/skip-list.md`](docs/skip-list.md).
 
@@ -186,6 +200,7 @@ flowchart LR
 - ✅ **Make decisions and justify them.** No design is "best". The trade-offs are what interviewers grade.
 - ❌ **Don't memorize reference diagrams** or name-drop Kafka or Cassandra without a reason.
 - ❌ **Don't hoard repos.** Most system design repos cover the same 30 topics.
+- ⚠️ **Be skeptical of hype.** In 2026 the most-recommended resource is also the most suspected of paid promotion. See [what Reddit says](docs/community-insights.md).
 
 📖 More in [`docs/study-method.md`](docs/study-method.md).
 
@@ -199,8 +214,9 @@ flowchart LR
 ├── TRACKER.md                    ← copy-and-tick progress checklist
 ├── docs/
 │   ├── roadmap.md                ← stage-by-stage plan with checkpoints
-│   ├── web-resources-ranked.md   ← 13 free sites and repos, ranked
+│   ├── web-resources-ranked.md   ← 15 free sites and repos, ranked
 │   ├── interview-expectations.md ← what each level is actually asked
+│   ├── community-insights.md     ← Reddit + HN research, 2024–26
 │   ├── study-method.md
 │   ├── skip-list.md
 │   └── resources/
@@ -209,6 +225,7 @@ flowchart LR
 │       ├── university-courses.md
 │       ├── youtube.md
 │       ├── hands-on.md
+│       ├── lld-india.md          ← machine coding for Indian interviews
 │       └── papers.md
 └── assets/banner.svg
 ```
@@ -219,7 +236,8 @@ flowchart LR
 
 - Each web course and repo was inspected directly: lesson counts, listed minutes, GitHub metadata through `gh api`, and paywall checks.
 - Prices come from **official pricing pages where possible**. Third-party figures are labeled as such.
-- Community sentiment comes from Reddit (r/cscareerquestions, r/csMajors, r/developersIndia, r/leetcode), Hacker News and interviewer blogs. It is anecdotal and labeled that way.
+- Community sentiment comes from about 60 Reddit threads (r/cscareerquestions, r/ExperiencedDevs, r/csMajors, r/leetcode, r/developersIndia, r/LeetcodeDesi), Hacker News and interviewer blogs. It is anecdotal and labeled that way. Details are in [community insights](docs/community-insights.md).
+- Hello Interview's free vs premium status was **checked page by page** (76 pages).
 - **All links were checked in December 2026.** A few publishers (O'Reilly, Shroff, Cloudflare) block automated checks but work in a browser.
 
 > [!WARNING]
